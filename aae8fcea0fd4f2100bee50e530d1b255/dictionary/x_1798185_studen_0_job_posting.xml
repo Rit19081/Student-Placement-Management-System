@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="e47ff8660f18f2100bee50e530d1b26b" label="Job Posting" max_length="40" name="x_1798185_studen_0_job_posting" type="collection">
+        <element label="Department Eligible" max_length="40" name="department_eligible" type="string"/>
+        <element label="Deadline" max_length="40" name="deadline" type="glide_date"/>
+        <element display="true" label="Title" max_length="40" name="title" type="string"/>
+        <element label="Min CGPA" max_length="38" name="min_cgpa" type="decimal"/>
+        <element label="Description" max_length="200" name="description" type="string"/>
+        <element label="Company" max_length="32" name="company" reference="x_1798185_studen_0_company_profile" type="reference"/>
+        <element choice="3" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Open" sequence="0" value="open"/>
+                <element inactive_on_update="false" label="Closed" sequence="1" value="closed"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="company"/>
+        </index>
+    </element>
+</database>

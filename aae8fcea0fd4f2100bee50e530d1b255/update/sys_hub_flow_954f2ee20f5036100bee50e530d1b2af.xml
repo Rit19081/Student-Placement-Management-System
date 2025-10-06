@@ -1,0 +1,1263 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,timeFromCreateToActivate=263703000,viewActivatedIn=diagramming</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name>FlowTemplate_Empty</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>interview_scheduled</internal_name>
+        <label_cache>[{"name":"Created_1.current.application.student.roll_number","label":"Trigger - Record Created➛Interview Schedule Record➛Application➛Student➛Roll Number","reference":"","reference_display":"Roll Number","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_student_profile","column_name":"roll_number","usedInstances":{"41cf902e-8ede-4783-a259-eaa454111dc2":[null]}},{"name":"Created_1.current.application.job_posting.company.contact_person","label":"Trigger - Record Created➛Interview Schedule Record➛Application➛Job Posting➛Company➛Contact Person","reference":"","reference_display":"Contact Person","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_company_profile","column_name":"contact_person","usedInstances":{"41cf902e-8ede-4783-a259-eaa454111dc2":[null]}},{"name":"Created_1.current.application.job_posting.company.email","label":"Trigger - Record Created➛Interview Schedule Record➛Application➛Job Posting➛Company➛Email","reference":"","reference_display":"Email","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_company_profile","column_name":"email","usedInstances":{"41cf902e-8ede-4783-a259-eaa454111dc2":["ah_to"]}},{"name":"Created_1.current.application.student.email","label":"Trigger - Record Created➛Interview Schedule Record➛Application➛Student➛Email","reference":"","reference_display":"Email","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_student_profile","column_name":"email","usedInstances":{"264464bc-915d-4604-9992-3d3b4cdfcb8c":["ah_to"],"4709df60-3667-409c-a59c-e957e3438d22":["condition"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Interview Schedule Record","reference":"x_1798185_studen_0_interview_schedule","reference_display":"Interview Schedule","type":"reference","base_type":"reference","usedInstances":{"264464bc-915d-4604-9992-3d3b4cdfcb8c":["record"],"41cf902e-8ede-4783-a259-eaa454111dc2":["record"]},"attributes":{}},{"name":"Created_1.current.application.job_posting.title","label":"Trigger - Record Created➛Interview Schedule Record➛Application➛Job Posting➛Title","reference":"","reference_display":"Title","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_job_posting","column_name":"title","usedInstances":{"264464bc-915d-4604-9992-3d3b4cdfcb8c":["ah_subject",null],"41cf902e-8ede-4783-a259-eaa454111dc2":[null]}},{"name":"Created_1.current.application.student.name","label":"Trigger - Record Created➛Interview Schedule Record➛Application➛Student➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_student_profile","column_name":"name","usedInstances":{"264464bc-915d-4604-9992-3d3b4cdfcb8c":[null],"41cf902e-8ede-4783-a259-eaa454111dc2":["ah_subject",null]}},{"name":"Created_1.current.application.job_posting.company.name","label":"Trigger - Record Created➛Interview Schedule Record➛Application➛Job Posting➛Company➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_company_profile","column_name":"name","usedInstances":{"264464bc-915d-4604-9992-3d3b4cdfcb8c":[null]}},{"name":"Created_1.current.date","label":"Trigger - Record Created➛Interview Schedule Record➛Date","reference":"","reference_display":"Date","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"x_1798185_studen_0_interview_schedule","column_name":"date","usedInstances":{"264464bc-915d-4604-9992-3d3b4cdfcb8c":[null],"41cf902e-8ede-4783-a259-eaa454111dc2":[null]}},{"name":"Created_1.current.location_link","label":"Trigger - Record Created➛Interview Schedule Record➛Location / Link","reference":"","reference_display":"Location / Link","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_interview_schedule","column_name":"location_link","usedInstances":{"264464bc-915d-4604-9992-3d3b4cdfcb8c":[null],"41cf902e-8ede-4783-a259-eaa454111dc2":[null]}}]</label_cache>
+        <master_snapshot>8a3d926f0f9c3a100bee50e530d1b22d</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Interview Scheduled</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>123d926f0f9c3a100bee50e530d1b262</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-03 10:27:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>954f2ee20f5036100bee50e530d1b2af</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Interview Scheduled</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Student Placement Management" source="x_1798185_studen_0">aae8fcea0fd4f2100bee50e530d1b255</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_update_name>sys_hub_flow_954f2ee20f5036100bee50e530d1b2af</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=954f2ee20f5036100bee50e530d1b2af"/>
+    <sys_variable_value action="delete_multiple" query="document_key=954f2ee20f5036100bee50e530d1b2af"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1798185_studen_0_interview_schedule">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>123d926f0f9c3a100bee50e530d1b262</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <table>x_1798185_studen_0_interview_schedule</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>954f2ee20f5036100bee50e530d1b2af</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>5e3d926f0f9c3a100bee50e530d1b262</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <trigger display_value="">123d926f0f9c3a100bee50e530d1b262</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=954f2ee20f5036100bee50e530d1b2af^sys_idNOT IN5e3d926f0f9c3a100bee50e530d1b262"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=954f2ee20f5036100bee50e530d1b2af"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=954f2ee20f5036100bee50e530d1b2af^sys_idNOT INd54f2ee20f5036100bee50e530d1b2b0"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>954f2ee20f5036100bee50e530d1b2af</id>
+        <name>Interview Scheduled</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-03 10:27:25</sys_created_on>
+        <sys_id>d54f2ee20f5036100bee50e530d1b2b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-03 10:27:25</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=d54f2ee20f5036100bee50e530d1b2b0"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=954f2ee20f5036100bee50e530d1b2af^sys_idNOT IN2882e30b0f1cb6100bee50e530d1b2ff,e082270b0f1cb6100bee50e530d1b203"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Interview Scheduled">954f2ee20f5036100bee50e530d1b2af</model>
+        <model_id>954f2ee20f5036100bee50e530d1b2af</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_954f2ee20f5036100bee50e530d1b2af</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:28:14</sys_created_on>
+        <sys_id>2882e30b0f1cb6100bee50e530d1b2ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:28:14</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=2882e30b0f1cb6100bee50e530d1b2ff"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Interview Scheduled">954f2ee20f5036100bee50e530d1b2af</model>
+        <model_id>954f2ee20f5036100bee50e530d1b2af</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_954f2ee20f5036100bee50e530d1b2af</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:28:14</sys_created_on>
+        <sys_id>e082270b0f1cb6100bee50e530d1b203</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:28:14</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e082270b0f1cb6100bee50e530d1b203"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=954f2ee20f5036100bee50e530d1b2af"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=954f2ee20f5036100bee50e530d1b2af"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=954f2ee20f5036100bee50e530d1b2af^sys_idNOT IN28822f0b0f1cb6100bee50e530d1b2df"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Interview Scheduled">954f2ee20f5036100bee50e530d1b2af</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:28:15</sys_created_on>
+        <sys_id>28822f0b0f1cb6100bee50e530d1b2df</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:33:27</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPXcAFdPE1b7tJFjWw3aC2t30IUoESSZsoTbkSpcS7yL93qJtlXRw7VrbOiwGRFOfM0ZkzpO9/6By5hOtX+gK5nOg9nQlJAoH4YrshMCzVsCPQWs2tkcBI+sFWv5JBRHo6Dfz1gqw3HElYTBEPYdAPMAn0K7Onx4hHZL4Npxh2gveTbbI99Wwanp8cczQZm+OBE8oIE+EYToIiZuTRCb0VwVGyHrMQIm3/zF6b5mu0+W6Nt2IcB0ToV/cPPX2DAggpFZwflSmmMHnUQxOLGJ5t2pZlGNa4b7pD2zUtbCNiGLBhlZ9KDrKBph0B5EkSgQkuuKkxGBCE7wTfFitWkHrK1ho9hew77D421DpKALtH0rni0clISYe9lc88creRzBfpSIoznfR5tBZfU/yKTkJRxGVOJ4xEIexHNgqyApEhovOV/zjLA35mIskum+S+h3jxhKQMmBtJEirCKeNAvZNyE/pRkKCf3V7fzW6cvz4urn+7nTmz2/liNr1e3N7oz0lezr+R2jFFmGFx0nSeCw18ZoSrDxhuQwe+ZE8PvYBt5EdPsjhX4nNvp+5rX2CWsFJTuJdPhfsKz7M/JHHDaBW5V4qYC/3v2z/qMk4HT9PtcIgQJqhFty4t6baceQM02UBCObtDCs5GjpFw3zD+JxFnRvVaDa99TPjNbjsdJpdLUDUTm0gqth6RkKEjfQdh7JR4VEsB00uiTnN7flHBQSTgBaf4HnUdJ7QV/H1hIcC9hyrMuUm2hHn6JdtyFgnNhw8HP5oXBUCN1HJfo9M1WmaM0jnhxJMlEdBvYfnpdxaGTCxLqIugCQe1mEU4EJOWp5TGDs8M/tBlEddJjytkVor55Eo2TUpdQi1jpOrYNGyXmsbIGCCKbcPwrFIl18G0opQVSbxJRZ9Wz2EiRn6E9KoUZ+CNcjUcJaN4X4M5CUoimW1cdwPN7AiapaBV7M8+yf8KWabDN/vqPJRax70f4RjBG/hYGzzSASn3H8F6X+F+LvL+WQZ+JHDVjtSeGhPaboX2S8bfhw6dkPoBOQxgf8UleeCO9ly4SGw7cD+bmu6E9IkBpmeD37mDycT1kEXpaDgilllxvx2MRmzvwvVeUFvcJNc2B2wUTtyktxO87wyANR88GeD5DpgJs9H/0rn34XSPK7gIA9TA4crLaoa35AyTfK7baq+Fjnf1fW7F0/HEG5ijkTeCWwtUPO0TF5l9a4Amo6E9HlQqvgblEEzZwMxPucuoW6gC0uIG39Kpy7qcv6VsQyKlakend2kB59jkHZQGKXVK9Vm0xFT8QPvqi1+nu3XanEADTC60XbXrY1CoD6u9LQzXl6vaeQFCf4LxvdDqnNnCysVdqSoiifdzPftKRfrjwYTazRZDJ00WswPTDvPijxdHVkjcWmtN54xjBR831k3rweAVEq7IpHxiOHCk6YoUs3NSrLcjxT77GJXXYus98jVg31ELS84V5/QxFZM4Pi2b942vwYQGQTRGteyfRII1d6vJFQFKOZyXIaCmop/r2uUuUodSKPjnAklP4LVuBsNadoC6vEZVkUK3N2CCR2gwsFvOw5PqDbgJ0At4L75tnVwVcVORHexdp+1b3bOxe5Uku6+II/tSp1k3N6fzsm5sTy9lfX7jOXR/b0BxoS3l4T9Nze0/Wh8AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=954f2ee20f5036100bee50e530d1b2af^sys_idNOT IN3cb3278b0f1cb6100bee50e530d1b241,ec822f0b0f1cb6100bee50e530d1b2e3"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Interview Scheduled">954f2ee20f5036100bee50e530d1b2af</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>4709df60-3667-409c-a59c-e957e3438d22</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:33:27</sys_created_on>
+        <sys_id>3cb3278b0f1cb6100bee50e530d1b241</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 15:14:21</sys_updated_on>
+        <ui_id>41cf902e-8ede-4783-a259-eaa454111dc2</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3cb3278b0f1cb6100bee50e530d1b241"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Interview Scheduled">954f2ee20f5036100bee50e530d1b2af</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id>7afde3a4-47f8-49ae-9aa8-5b1d71d0d7e7</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:28:15</sys_created_on>
+        <sys_id>ec822f0b0f1cb6100bee50e530d1b2e3</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 15:14:21</sys_updated_on>
+        <ui_id>264464bc-915d-4604-9992-3d3b4cdfcb8c</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ec822f0b0f1cb6100bee50e530d1b2e3"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=954f2ee20f5036100bee50e530d1b2af"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=954f2ee20f5036100bee50e530d1b2af^sys_idNOT INac822f0b0f1cb6100bee50e530d1b2e0,f4b3278b0f1cb6100bee50e530d1b23f"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a4822f0b0f1cb6100bee50e530d1b2e0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Interview Scheduled">954f2ee20f5036100bee50e530d1b2af</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:28:15</sys_created_on>
+        <sys_id>ac822f0b0f1cb6100bee50e530d1b2e0</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:28</sys_updated_on>
+        <ui_id>7afde3a4-47f8-49ae-9aa8-5b1d71d0d7e7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K8HPxthOE9a8lS6FwtqMJRTGKOZauk7EZMmT5KReyH/flT/S0Kbb2Pa4N+vcq3vOuTp4H+jaVbWzK31lrVirYPblMQyE8hh97wMFJQazgGnFhRNaZS0QBluQtS/MSxByJOxIaTeal5VrqMiFrSQ0Dz/rYRshucGesQJDcx2aYLZ/UXJNhZmEHCWNWjoj1JquC06nIoYiuWQJG6fTcRrH6buLJJ+O8yTlY0AYU99w8XowMPrQIuGbzjwf4XZg0oZ7WUkcBvjkUHEk6gKkxTAoQXFw2jRHxCDwhZLPwEYoR+MC3/xkxXeanU4mvrFA8siwKx6PWb+8DmYbLRguKi+wQxzksr/DtKxLdd/58GvHAmrphrUTUluah5UX7VX0korlRu8+DYQ3QrUG+6LUDOTxBI7WkNcOrX8YlFjSoKyEqqLlZJXRW9FeJi1ltJZ0iAqpd0Tq0xQB88Ij2hFEN4S/b+EHMMK7uKMxdLmTmYMVLGuTR+OcIQuHdi3Zt9oL6gz2VrJuG9RgmRGVuyKeLfaqD+Hr2J4kdr+/pkdyyLMkYrWhHbiIhEjBoBVrXe0pIvSpPRxul/eL1fzu4+rz62D/zah/kf9LmBSTJJ6cz//F9Fz+zyT/7dCnvwi9f6bfzHwcx/9Dfxp6YbMuvL23lvyPM//oA94x2C43HJmwJGTlsdvhj+4LDQVAsFNop81Xb+EZO/wAfwESbxsGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fcb3278b0f1cb6100bee50e530d1b23e</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Interview Scheduled">954f2ee20f5036100bee50e530d1b2af</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:33:27</sys_created_on>
+        <sys_id>f4b3278b0f1cb6100bee50e530d1b23f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:28</sys_updated_on>
+        <ui_id>4709df60-3667-409c-a59c-e957e3438d22</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K8HPxthOE9a8lS6FwtqMJRTGKOZauk7EZMmT5KReyH/flT/S0Kbb2Pa4N+vcq3vOuTp4H+jaVbWzK31lrVirYPblMQyE8hh97wMFJQazgGnFhRNaZS0QBluQtS/MSxByJOxIaTeal5VrqMiFrSQ0Dz/rYRshucGesQJDcx2aYLZ/UXJNhZmEHCWNWjoj1JquC06nIoYiuWQJG6fTcRrH6buLJJ+O8yTlY0AYU99w8XowMPrQIuGbzjwf4XZg0oZ7WUkcBvjkUHEk6gKkxTAoQXFw2jRHxCDwhZLPwEYoR+MC3/xkxXeanU4mvrFA8siwKx6PWb+8DmYbLRguKi+wQxzksr/DtKxLdd/58GvHAmrphrUTUluah5UX7VX0korlRu8+DYQ3QrUG+6LUDOTxBI7WkNcOrX8YlFjSoKyEqqLlZJXRW9FeJi1ltJZ0iAqpd0Tq0xQB88Ij2hFEN4S/b+EHMMK7uKMxdLmTmYMVLGuTR+OcIQuHdi3Zt9oL6gz2VrJuG9RgmRGVuyKeLfaqD+Hr2J4kdr+/pkdyyLMkYrWhHbiIhEjBoBVrXe0pIvSpPRxul/eL1fzu4+rz62D/zah/kf9LmBSTJJ6cz//F9Fz+zyT/7dCnvwi9f6bfzHwcx/9Dfxp6YbMuvL23lvyPM//oA94x2C43HJmwJGTlsdvhj+4LDQVAsFNop81Xb+EZO/wAfwESbxsGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=954f2ee20f5036100bee50e530d1b2af^sys_idNOT IN24822f0b0f1cb6100bee50e530d1b2e6,28822f0b0f1cb6100bee50e530d1b2e5,38b3278b0f1cb6100bee50e530d1b243,60822f0b0f1cb6100bee50e530d1b2e6,70b3278b0f1cb6100bee50e530d1b244,74b3278b0f1cb6100bee50e530d1b243,ac822f0b0f1cb6100bee50e530d1b2e5,b0b3278b0f1cb6100bee50e530d1b243,bcb3278b0f1cb6100bee50e530d1b243,e8822f0b0f1cb6100bee50e530d1b2e5,f8b3278b0f1cb6100bee50e530d1b243"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>954f2ee20f5036100bee50e530d1b2af</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.location_link}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:28:15</sys_created_on>
+        <sys_id>24822f0b0f1cb6100bee50e530d1b2e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:28:15</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>81de4633-3cb9-4b35-89d1-db7ccc608ae3</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>954f2ee20f5036100bee50e530d1b2af</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.application.student.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:28:15</sys_created_on>
+        <sys_id>28822f0b0f1cb6100bee50e530d1b2e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:28:15</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>cdf1bdf2-00f1-47d9-995c-d471d683c3ff</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>954f2ee20f5036100bee50e530d1b2af</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.application.student.roll_number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:33:27</sys_created_on>
+        <sys_id>38b3278b0f1cb6100bee50e530d1b243</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:33:27</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>642d6e5c-a380-4298-866a-d7abbf411c6d</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>954f2ee20f5036100bee50e530d1b2af</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:28:15</sys_created_on>
+        <sys_id>60822f0b0f1cb6100bee50e530d1b2e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:28:15</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c09a3297-abcf-4fdb-bdc9-6472bcbf474d</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>954f2ee20f5036100bee50e530d1b2af</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.location_link}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:33:27</sys_created_on>
+        <sys_id>70b3278b0f1cb6100bee50e530d1b244</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:33:27</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>21d1ad14-e41d-4565-9aba-5f6ff5d45b11</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>954f2ee20f5036100bee50e530d1b2af</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.application.student.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:33:27</sys_created_on>
+        <sys_id>74b3278b0f1cb6100bee50e530d1b243</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:33:27</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>cfd97fb9-75b9-4884-a4ef-29a691c60991</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>954f2ee20f5036100bee50e530d1b2af</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.application.job_posting.company.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:28:15</sys_created_on>
+        <sys_id>ac822f0b0f1cb6100bee50e530d1b2e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:28:15</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>9c32c905-a940-460d-9ffe-74772579126d</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>954f2ee20f5036100bee50e530d1b2af</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.application.job_posting.company.contact_person}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:33:27</sys_created_on>
+        <sys_id>b0b3278b0f1cb6100bee50e530d1b243</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:33:27</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>4557b74e-3f43-4fa0-a877-79c5c98151c1</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>954f2ee20f5036100bee50e530d1b2af</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:33:27</sys_created_on>
+        <sys_id>bcb3278b0f1cb6100bee50e530d1b243</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:33:27</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>e0dc098f-d1b9-443d-a6ef-fc956129f2cb</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>954f2ee20f5036100bee50e530d1b2af</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.application.job_posting.title}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:28:15</sys_created_on>
+        <sys_id>e8822f0b0f1cb6100bee50e530d1b2e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:28:15</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>554bfdf7-222d-4108-8a0f-dda2978341f8</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>954f2ee20f5036100bee50e530d1b2af</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.application.job_posting.title}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:33:27</sys_created_on>
+        <sys_id>f8b3278b0f1cb6100bee50e530d1b243</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:33:27</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>17876bd5-a931-4638-93be-18082fc1940f</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=954f2ee20f5036100bee50e530d1b2af"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_954f2ee20f5036100bee50e530d1b2af</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:28:14</sys_created_on>
+        <sys_id>e082270b0f1cb6100bee50e530d1b202</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Student Placement Management" source="x_1798185_studen_0">aae8fcea0fd4f2100bee50e530d1b255</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:28:14</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_954f2ee20f5036100bee50e530d1b2af</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-05 03:28:15</sys_created_on>
+        <sys_id>e482270b0f1cb6100bee50e530d1b205</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Student Placement Management" source="x_1798185_studen_0">aae8fcea0fd4f2100bee50e530d1b255</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-05 03:28:15</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_954f2ee20f5036100bee50e530d1b2af"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_954f2ee20f5036100bee50e530d1b2af"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=diagramming</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>interview_scheduled</internal_name>
+        <label_cache>[{"name":"Created_1.current.application.student.roll_number","label":"Trigger - Record Created➛Interview Schedule Record➛Application➛Student➛Roll Number","reference":"","reference_display":"Roll Number","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_student_profile","column_name":"roll_number","usedInstances":{"41cf902e-8ede-4783-a259-eaa454111dc2":[null]}},{"name":"Created_1.current.application.job_posting.company.contact_person","label":"Trigger - Record Created➛Interview Schedule Record➛Application➛Job Posting➛Company➛Contact Person","reference":"","reference_display":"Contact Person","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_company_profile","column_name":"contact_person","usedInstances":{"41cf902e-8ede-4783-a259-eaa454111dc2":[null]}},{"name":"Created_1.current.application.job_posting.company.email","label":"Trigger - Record Created➛Interview Schedule Record➛Application➛Job Posting➛Company➛Email","reference":"","reference_display":"Email","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_company_profile","column_name":"email","usedInstances":{"41cf902e-8ede-4783-a259-eaa454111dc2":["ah_to"]}},{"name":"Created_1.current.application.student.email","label":"Trigger - Record Created➛Interview Schedule Record➛Application➛Student➛Email","reference":"","reference_display":"Email","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_student_profile","column_name":"email","usedInstances":{"264464bc-915d-4604-9992-3d3b4cdfcb8c":["ah_to"],"4709df60-3667-409c-a59c-e957e3438d22":["condition"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Interview Schedule Record","reference":"x_1798185_studen_0_interview_schedule","reference_display":"Interview Schedule","type":"reference","base_type":"reference","usedInstances":{"264464bc-915d-4604-9992-3d3b4cdfcb8c":["record"],"41cf902e-8ede-4783-a259-eaa454111dc2":["record"]},"attributes":{}},{"name":"Created_1.current.application.job_posting.title","label":"Trigger - Record Created➛Interview Schedule Record➛Application➛Job Posting➛Title","reference":"","reference_display":"Title","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_job_posting","column_name":"title","usedInstances":{"264464bc-915d-4604-9992-3d3b4cdfcb8c":["ah_subject",null],"41cf902e-8ede-4783-a259-eaa454111dc2":[null]}},{"name":"Created_1.current.application.student.name","label":"Trigger - Record Created➛Interview Schedule Record➛Application➛Student➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_student_profile","column_name":"name","usedInstances":{"264464bc-915d-4604-9992-3d3b4cdfcb8c":[null],"41cf902e-8ede-4783-a259-eaa454111dc2":["ah_subject",null]}},{"name":"Created_1.current.application.job_posting.company.name","label":"Trigger - Record Created➛Interview Schedule Record➛Application➛Job Posting➛Company➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_company_profile","column_name":"name","usedInstances":{"264464bc-915d-4604-9992-3d3b4cdfcb8c":[null]}},{"name":"Created_1.current.date","label":"Trigger - Record Created➛Interview Schedule Record➛Date","reference":"","reference_display":"Date","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"x_1798185_studen_0_interview_schedule","column_name":"date","usedInstances":{"264464bc-915d-4604-9992-3d3b4cdfcb8c":[null],"41cf902e-8ede-4783-a259-eaa454111dc2":[null]}},{"name":"Created_1.current.location_link","label":"Trigger - Record Created➛Interview Schedule Record➛Location / Link","reference":"","reference_display":"Location / Link","type":"string","base_type":"string","parent_table_name":"x_1798185_studen_0_interview_schedule","column_name":"location_link","usedInstances":{"264464bc-915d-4604-9992-3d3b4cdfcb8c":[null],"41cf902e-8ede-4783-a259-eaa454111dc2":[null]}}]</label_cache>
+        <master>true</master>
+        <name>Interview Scheduled</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Interview Scheduled">954f2ee20f5036100bee50e530d1b2af</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8a3d926f0f9c3a100bee50e530d1b22d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:29</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=8a3d926f0f9c3a100bee50e530d1b22d"/>
+    <sys_variable_value action="delete_multiple" query="document_key=8a3d926f0f9c3a100bee50e530d1b22d"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=8a3d926f0f9c3a100bee50e530d1b22d"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=8a3d926f0f9c3a100bee50e530d1b22d^sys_idNOT INce3d926f0f9c3a100bee50e530d1b22e"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>8a3d926f0f9c3a100bee50e530d1b22d</id>
+        <name>Interview Scheduled</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:29</sys_created_on>
+        <sys_id>ce3d926f0f9c3a100bee50e530d1b22e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:29</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=ce3d926f0f9c3a100bee50e530d1b22e"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=8a3d926f0f9c3a100bee50e530d1b22d^sys_idNOT IN523d926f0f9c3a100bee50e530d1b23f,823d926f0f9c3a100bee50e530d1b230"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Interview Scheduled">8a3d926f0f9c3a100bee50e530d1b22d</model>
+        <model_id>8a3d926f0f9c3a100bee50e530d1b22d</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_8a3d926f0f9c3a100bee50e530d1b22d</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:29</sys_created_on>
+        <sys_id>523d926f0f9c3a100bee50e530d1b23f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:29</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=523d926f0f9c3a100bee50e530d1b23f"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Interview Scheduled">8a3d926f0f9c3a100bee50e530d1b22d</model>
+        <model_id>8a3d926f0f9c3a100bee50e530d1b22d</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_8a3d926f0f9c3a100bee50e530d1b22d</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:29</sys_created_on>
+        <sys_id>823d926f0f9c3a100bee50e530d1b230</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:29</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=823d926f0f9c3a100bee50e530d1b230"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=8a3d926f0f9c3a100bee50e530d1b22d"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8a3d926f0f9c3a100bee50e530d1b22d"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=8a3d926f0f9c3a100bee50e530d1b22d^sys_idNOT IN923d926f0f9c3a100bee50e530d1b253"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Interview Scheduled">8a3d926f0f9c3a100bee50e530d1b22d</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>923d926f0f9c3a100bee50e530d1b253</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPXcAFdPE1b7tJFjWw3aC2t30IUoESSZsoTbkSpcS7yL93qJtlXRw7VrbOiwGRFOfM0ZkzpO9/6By5hOtX+gK5nOg9nQlJAoH4YrshMCzVsCPQWs2tkcBI+sFWv5JBRHo6Dfz1gqw3HElYTBEPYdAPMAn0K7Onx4hHZL4Npxh2gveTbbI99Wwanp8cczQZm+OBE8oIE+EYToIiZuTRCb0VwVGyHrMQIm3/zF6b5mu0+W6Nt2IcB0ToV/cPPX2DAggpFZwflSmmMHnUQxOLGJ5t2pZlGNa4b7pD2zUtbCNiGLBhlZ9KDrKBph0B5EkSgQkuuKkxGBCE7wTfFitWkHrK1ho9hew77D421DpKALtH0rni0clISYe9lc88creRzBfpSIoznfR5tBZfU/yKTkJRxGVOJ4xEIexHNgqyApEhovOV/zjLA35mIskum+S+h3jxhKQMmBtJEirCKeNAvZNyE/pRkKCf3V7fzW6cvz4urn+7nTmz2/liNr1e3N7oz0lezr+R2jFFmGFx0nSeCw18ZoSrDxhuQwe+ZE8PvYBt5EdPsjhX4nNvp+5rX2CWsFJTuJdPhfsKz7M/JHHDaBW5V4qYC/3v2z/qMk4HT9PtcIgQJqhFty4t6baceQM02UBCObtDCs5GjpFw3zD+JxFnRvVaDa99TPjNbjsdJpdLUDUTm0gqth6RkKEjfQdh7JR4VEsB00uiTnN7flHBQSTgBaf4HnUdJ7QV/H1hIcC9hyrMuUm2hHn6JdtyFgnNhw8HP5oXBUCN1HJfo9M1WmaM0jnhxJMlEdBvYfnpdxaGTCxLqIugCQe1mEU4EJOWp5TGDs8M/tBlEddJjytkVor55Eo2TUpdQi1jpOrYNGyXmsbIGCCKbcPwrFIl18G0opQVSbxJRZ9Wz2EiRn6E9KoUZ+CNcjUcJaN4X4M5CUoimW1cdwPN7AiapaBV7M8+yf8KWabDN/vqPJRax70f4RjBG/hYGzzSASn3H8F6X+F+LvL+WQZ+JHDVjtSeGhPaboX2S8bfhw6dkPoBOQxgf8UleeCO9ly4SGw7cD+bmu6E9IkBpmeD37mDycT1kEXpaDgilllxvx2MRmzvwvVeUFvcJNc2B2wUTtyktxO87wyANR88GeD5DpgJs9H/0rn34XSPK7gIA9TA4crLaoa35AyTfK7baq+Fjnf1fW7F0/HEG5ijkTeCWwtUPO0TF5l9a4Amo6E9HlQqvgblEEzZwMxPucuoW6gC0uIG39Kpy7qcv6VsQyKlakend2kB59jkHZQGKXVK9Vm0xFT8QPvqi1+nu3XanEADTC60XbXrY1CoD6u9LQzXl6vaeQFCf4LxvdDqnNnCysVdqSoiifdzPftKRfrjwYTazRZDJ00WswPTDvPijxdHVkjcWmtN54xjBR831k3rweAVEq7IpHxiOHCk6YoUs3NSrLcjxT77GJXXYus98jVg31ELS84V5/QxFZM4Pi2b942vwYQGQTRGteyfRII1d6vJFQFKOZyXIaCmop/r2uUuUodSKPjnAklP4LVuBsNadoC6vEZVkUK3N2CCR2gwsFvOw5PqDbgJ0At4L75tnVwVcVORHexdp+1b3bOxe5Uku6+II/tSp1k3N6fzsm5sTy9lfX7jOXR/b0BxoS3l4T9Nze0/Wh8AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=8a3d926f0f9c3a100bee50e530d1b22d^sys_idNOT IN9a3d926f0f9c3a100bee50e530d1b24e,9a3d926f0f9c3a100bee50e530d1b251"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Interview Scheduled">8a3d926f0f9c3a100bee50e530d1b22d</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id>7afde3a4-47f8-49ae-9aa8-5b1d71d0d7e7</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>9a3d926f0f9c3a100bee50e530d1b24e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <ui_id>264464bc-915d-4604-9992-3d3b4cdfcb8c</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9a3d926f0f9c3a100bee50e530d1b24e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Interview Scheduled">8a3d926f0f9c3a100bee50e530d1b22d</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>4709df60-3667-409c-a59c-e957e3438d22</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>9a3d926f0f9c3a100bee50e530d1b251</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <ui_id>41cf902e-8ede-4783-a259-eaa454111dc2</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9a3d926f0f9c3a100bee50e530d1b251"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=8a3d926f0f9c3a100bee50e530d1b22d"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=8a3d926f0f9c3a100bee50e530d1b22d^sys_idNOT IN123d926f0f9c3a100bee50e530d1b24c,da3d926f0f9c3a100bee50e530d1b24a"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fcb3278b0f1cb6100bee50e530d1b23e</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Interview Scheduled">8a3d926f0f9c3a100bee50e530d1b22d</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>123d926f0f9c3a100bee50e530d1b24c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <ui_id>4709df60-3667-409c-a59c-e957e3438d22</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0HPxthOE9a8lTSFQtuMJRTGKOZalhMxWfL0kdQz+e+78kcS1u6jdI97i86V7j3n+B7SEOVs5axZqytj+EaS2ZengHDpMfzdEAklIzNClcy55UqmLRCQHQjnC4sSuBhxM5LKjhZlZWss5txUAurH392hWy5yzfqJFWjsa5kms+anEs+xRRFBEV/SmI6T6TiJouTDRZxNx1mc5GNgMMaGAjIm8Op8oDq6a5HglxpsXXncWM3lpj/f9V1WA6h07lnFUUDYs2UyZ8inAGFYQEqQOVil6yOiGeRLKU7AlkuL7Yi//Gz4dxyYTCb+YsFQImVd8XhMe+86uLgGC0jFUet0f5VuFafMdObkrAAn7Pwc6y4sKy+1e2IhE8NrJVwpHzpHyLHB8KkQcQZJsMor9dR7HcVqq/afBpY3XLau9EWhKIjjCSx6lznr+TSECVZio7SEqkJH00qrHW8fI5cy3Ag8hIVQexzqNzAE6omHaCyEN4hft/AjaO5V3GMbfNzRzMBwmrbbiu3QJkYOATG1mQsw5iQS3U2/OU+xk9yLSzt//BOqeWWvcPKO9ToOwcvlP9v7ppnjt7YsT+OQOo2u2BCpCU6hpW+s8yNC5nf/cLhdPSzXi/uP688v4/GeVm9L0SVMikkcTV5P0cX0tRS9kp83Rif5Q3T8d/vL5ERR9D86744ON2m38L22dvg/TM6Tj0k38+g15QaprT12O/y7+EKNy8XpObRX+qsXdcIOPwB7LiolpwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a4822f0b0f1cb6100bee50e530d1b2e0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Interview Scheduled">8a3d926f0f9c3a100bee50e530d1b22d</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>da3d926f0f9c3a100bee50e530d1b24a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <ui_id>7afde3a4-47f8-49ae-9aa8-5b1d71d0d7e7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0HPxthOE9a8lTSFQtuMJRTGKOZalhMxWfL0kdQz+e+78kcS1u6jdI97i86V7j3n+B7SEOVs5axZqytj+EaS2ZengHDpMfzdEAklIzNClcy55UqmLRCQHQjnC4sSuBhxM5LKjhZlZWss5txUAurH392hWy5yzfqJFWjsa5kms+anEs+xRRFBEV/SmI6T6TiJouTDRZxNx1mc5GNgMMaGAjIm8Op8oDq6a5HglxpsXXncWM3lpj/f9V1WA6h07lnFUUDYs2UyZ8inAGFYQEqQOVil6yOiGeRLKU7AlkuL7Yi//Gz4dxyYTCb+YsFQImVd8XhMe+86uLgGC0jFUet0f5VuFafMdObkrAAn7Pwc6y4sKy+1e2IhE8NrJVwpHzpHyLHB8KkQcQZJsMor9dR7HcVqq/afBpY3XLau9EWhKIjjCSx6lznr+TSECVZio7SEqkJH00qrHW8fI5cy3Ag8hIVQexzqNzAE6omHaCyEN4hft/AjaO5V3GMbfNzRzMBwmrbbiu3QJkYOATG1mQsw5iQS3U2/OU+xk9yLSzt//BOqeWWvcPKO9ToOwcvlP9v7ppnjt7YsT+OQOo2u2BCpCU6hpW+s8yNC5nf/cLhdPSzXi/uP688v4/GeVm9L0SVMikkcTV5P0cX0tRS9kp83Rif5Q3T8d/vL5ERR9D86744ON2m38L22dvg/TM6Tj0k38+g15QaprT12O/y7+EKNy8XpObRX+qsXdcIOPwB7LiolpwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=8a3d926f0f9c3a100bee50e530d1b22d^sys_idNOT IN123d926f0f9c3a100bee50e530d1b254,123d926f0f9c3a100bee50e530d1b255,163d926f0f9c3a100bee50e530d1b254,1a3d926f0f9c3a100bee50e530d1b253,1a3d926f0f9c3a100bee50e530d1b254,1e3d926f0f9c3a100bee50e530d1b254,923d926f0f9c3a100bee50e530d1b254,963d926f0f9c3a100bee50e530d1b254,9a3d926f0f9c3a100bee50e530d1b254,9e3d926f0f9c3a100bee50e530d1b253,9e3d926f0f9c3a100bee50e530d1b254"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8a3d926f0f9c3a100bee50e530d1b22d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.application.student.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>123d926f0f9c3a100bee50e530d1b254</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>cfd97fb9-75b9-4884-a4ef-29a691c60991</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8a3d926f0f9c3a100bee50e530d1b22d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.application.job_posting.company.contact_person}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>123d926f0f9c3a100bee50e530d1b255</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>4557b74e-3f43-4fa0-a877-79c5c98151c1</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8a3d926f0f9c3a100bee50e530d1b22d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.application.student.roll_number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>163d926f0f9c3a100bee50e530d1b254</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>642d6e5c-a380-4298-866a-d7abbf411c6d</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8a3d926f0f9c3a100bee50e530d1b22d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.location_link}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>1a3d926f0f9c3a100bee50e530d1b253</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>81de4633-3cb9-4b35-89d1-db7ccc608ae3</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8a3d926f0f9c3a100bee50e530d1b22d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.application.job_posting.title}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>1a3d926f0f9c3a100bee50e530d1b254</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>17876bd5-a931-4638-93be-18082fc1940f</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8a3d926f0f9c3a100bee50e530d1b22d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.location_link}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>1e3d926f0f9c3a100bee50e530d1b254</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>21d1ad14-e41d-4565-9aba-5f6ff5d45b11</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8a3d926f0f9c3a100bee50e530d1b22d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.application.student.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>923d926f0f9c3a100bee50e530d1b254</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>cdf1bdf2-00f1-47d9-995c-d471d683c3ff</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8a3d926f0f9c3a100bee50e530d1b22d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.application.job_posting.company.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>963d926f0f9c3a100bee50e530d1b254</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>9c32c905-a940-460d-9ffe-74772579126d</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8a3d926f0f9c3a100bee50e530d1b22d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>9a3d926f0f9c3a100bee50e530d1b254</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c09a3297-abcf-4fdb-bdc9-6472bcbf474d</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8a3d926f0f9c3a100bee50e530d1b22d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.application.job_posting.title}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>9e3d926f0f9c3a100bee50e530d1b253</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>554bfdf7-222d-4108-8a0f-dda2978341f8</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>8a3d926f0f9c3a100bee50e530d1b22d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_id>9e3d926f0f9c3a100bee50e530d1b254</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>e0dc098f-d1b9-443d-a6ef-fc956129f2cb</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=8a3d926f0f9c3a100bee50e530d1b22d"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_8a3d926f0f9c3a100bee50e530d1b22d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:29</sys_created_on>
+        <sys_id>923d926f0f9c3a100bee50e530d1b23c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Student Placement Management" source="x_1798185_studen_0">aae8fcea0fd4f2100bee50e530d1b255</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:29</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_8a3d926f0f9c3a100bee50e530d1b22d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:29</sys_created_on>
+        <sys_id>963d926f0f9c3a100bee50e530d1b243</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Student Placement Management" source="x_1798185_studen_0">aae8fcea0fd4f2100bee50e530d1b255</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Student Placement Management">aae8fcea0fd4f2100bee50e530d1b255</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:29</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_8a3d926f0f9c3a100bee50e530d1b22d"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_8a3d926f0f9c3a100bee50e530d1b22d"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>954f2ee20f5036100bee50e530d1b2af</sys_id>
+        <latest_snapshot>8a3d926f0f9c3a100bee50e530d1b22d</latest_snapshot>
+        <compiler_build>glide-yokohama-12-18-2024__patch6-07-17-2025_07-27-2025_1301.zip</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=954f2ee20f5036100bee50e530d1b2af^sys_idNOT IN523d926f0f9c3a100bee50e530d1b264"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"523d926f0f9c3a100bee50e530d1b264","name":"plan","plan_signature":null}}</plan>
+        <plan_id>954f2ee20f5036100bee50e530d1b2af</plan_id>
+        <snapshot>29bd0f6b0f907a100bee50e530d1b214</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-06 11:42:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>523d926f0f9c3a100bee50e530d1b264</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-06 11:42:30</sys_updated_on>
+        <trigger display_value="">123d926f0f9c3a100bee50e530d1b262</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=954f2ee20f5036100bee50e530d1b2af"/>
+</record_update>
